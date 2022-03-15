@@ -1,4 +1,7 @@
-# Improving engagement
+# Rubber duck management
+Bringing forth the knowledge within
+
+## Improving engagement
 
 ## Some research
 
