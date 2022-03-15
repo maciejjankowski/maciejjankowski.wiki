@@ -1,6 +1,8 @@
 # Rubber duck management
 Bringing forth the knowledge within
 
+## Cross-cultural communication
+
 ## Improving engagement
 
 ## Some research
