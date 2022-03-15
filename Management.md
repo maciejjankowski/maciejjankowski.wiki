@@ -15,3 +15,10 @@ Bringing forth the knowledge within
 * [gallup news](https://news.gallup.com/businessjournal/811/feedback-real.aspx)
 * [socratic questioning](https://en.wikipedia.org/wiki/Socratic_questioning)
 * [socratic method](https://en.wikipedia.org/wiki/Socratic_method)
+
+
+* [Online Improv Cards](https://management30.com/online-improv-cards/)
+
+
+* [Kudo Box & Kudo Cards](https://management30.com/practice/kudo-cards/#download)
+
